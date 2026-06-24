@@ -1,0 +1,9 @@
+{
+  "name": "monad-hardware-co-scheduler",
+  "version": "1.0.0",
+  "description": "Simulation utility for locking parallel EVM workers to physical core affinities",
+  "main": "simulateHardwareScheduler.js",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
